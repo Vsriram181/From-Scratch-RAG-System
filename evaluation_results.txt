@@ -1,0 +1,381 @@
+
+============================================================
+Test 1: fact
+Question: What temperature increase is discussed in the report?
+
+Total chunks retrieved: 40
+
+--- Top Retrieved Chunks ---
+
+Chunk 1 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2729):
+1.2°C increase in the A2 scenario. 54 Pandey (2010). 1.8°C increase in the A2 scenario. 55 McMichael et al.
+
+Chunk 2 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2831):
+2012). 51 FAO (2008). 52 Little, Mahmoud, and Coppock (2001), cited in Morton (2012). 53 For local temperature increases of 1 to 2.5°C, with variation in magnitude  across parts of the region and models.
+
+Chunk 3 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3375):
+These local  estimates come with considerable uncertainty; there is high con- fidence, however, that temperature increases will be above any  levels experienced in the past 100 years.
+
+Chunk 4 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3484):
+The projections for 4°C warm- ing relative to 1961–90 (which corresponds to ~4.4°C above  pre-industrial levels) are largely consistent with the findings of  Schewe et al.
+
+Chunk 5 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3594):
+As such, Figure A1.1 Projections for surface-air temperature increase.
+
+Chunk 6 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3596):
+It further provides an update on global  climate impact projections for different levels of global warm- ing.
+
+Chunk 7 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3640):
+Scenario with increase of 2–2.5°C  compared to pre-industrial levels by the 2050s. 48 Auffhammer, Ramanathan, and Vincent (2011). 49 Auffhammer, Ramanathan, and Vincent (2011). 50 Lloyd et al.
+
+Chunk 8 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3647):
+(2007). 25 Under a 2.7°C warming above pre-industrial levels.
+
+Chunk 9 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3718):
+A  substantial increase in mortality is expected to be associated  with such heat extremes and has been observed in the past.
+
+Chunk 10 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3750):
+The right-hand panel shows projections of temperature increase for the scenarios assessed in this report in  the context of BAU projections from the recent Integrated Assessment Model (IAM) literature discussed in the text.
+
+Chunk 11 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3751):
+The right- hand panel shows projections of temperature increase for the scenarios assessed in this report in the context of business-as-usual (BAU) projections from the recent  Integrated Assessment Model (IAM) literature discussed in the Appendix.
+
+Chunk 12 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3793):
+An increase of 0.5 meters is likely exceeded by about 2070,  only 10 years after this level is exceeded under a pathway that  reaches 4°C warming by the end of the century.
+
+Chunk 13 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3815):
+Risks and impacts  grow rapidly with increasing temperature.
+
+Chunk 14 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3840):
+174,000 additional incidents, SRES A2 for 1.2°C warming. 52 Pandey (2010). 116,000 additional incidents, 1.8°C increase in SRES A2  scenario. 53 Pandey (2010).
+
+Chunk 15 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.3850):
+(2010). 26 Rate of increase depends on the specific climate model used (Emanuel,  Sundararajan, and Williams 2008). 27 Murakami, Wang, et al.
+
+--- Answer ---
+The report discusses warming up to and including a global mean temperature increase of 4°C above pre-industrial levels in the 21st century. Specifically, warming levels of 2°C and 4°C compared to the 1961–90 baseline were examined, with projections shown for impacts at these global warming levels. The current warming level is noted as 0.8°C, with efforts to hold warming below 2°C.
+
+Other specific temperature increases mentioned in various scenarios or for local areas include:
+*   1.2°C and 1.8°C in the A2 scenario.
+*   Local temperature increases of 1 to 2.5°C.
+*   2–2.5°C compared to pre-industrial levels by the 2050s.
+*   2.7°C above pre-industrial levels.
+*   1.1–1.3°C above pre-industrial levels globally for the 2020s.
+*   1.6–2.2°C above pre-industrial levels globally by the 2050s.
+*   4.1°C above pre-industrial levels in the SRES-A2 scenario, with local increases exceeding 4°C for Northern India.
+*   2.3°C and 3.2°C.
+*   4.7°C above pre-industrial levels in the SRES A1B scenario.
+*   1.9°C and 1.2°C in average maximum temperature over land by 2050 with different models.
+*   2.3°C and 2.1°C for the period 2041–79 under SRES A2 and B2.
+*   Moderate increases of 1–2°C.
+*   4.4°C degree increase by 2100 above pre-industrial levels under the A2 scenario.
+
+(Source: World_Bank_Turn_Down_the_Heat.pdf)
+
+============================================================
+Test 2: deep
+Question: What are the impacts of climate change on agriculture?
+
+Total chunks retrieved: 40
+
+--- Top Retrieved Chunks ---
+
+Chunk 1 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.1578):
+What are  the projected impacts of climate change on food crop productiv- ity in Africa and S Asia?
+
+Chunk 2 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.1768):
+Why are agricultural impacts  of climate change so uncertain?
+
+Chunk 3 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.1770):
+As  a consequence, climate change is expected to affect agriculture  by reducing the area suitable for agriculture, altering the grow- ing season length, and reducing the yield potential (Kotir 2011;  Thornton, Jones, Ericksen, and Challinor 2011a).
+
+Chunk 4 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2003):
+Climate Change - Impact on Agriculture and Costs of Adaptation.
+
+Chunk 5 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2017):
+Socio-economic and climate change impacts on agriculture:  an integrated assessment, 1990–2080.
+
+Chunk 6 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2066):
+Climate Change Impact  on Agriculture and Costs of Adaptation (No.
+
+Chunk 7 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2067):
+Looking into the Future of Agriculture in a Changing Climate.
+
+Chunk 8 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2156):
+The impact of climatic  change on agricultural production: Is it different for Africa?
+
+Chunk 9 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2156):
+The impact of climatic change on agricultural production: Is it  different for Africa?
+
+Chunk 10 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2208):
+Implications of climate change for  agricultural productivity in the early twenty-first century.
+
+Chunk 11 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2250):
+However, climate change  impacts are expected to affect not only livestock production but  also all alternative means of subsistence, such as crop farming  and harvesting wild animals and plant products.
+
+Chunk 12 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2258):
+Sector Based and Thematic Impacts  • Agricultural production is expected to be affected in the  near-term, as warming shifts the climatic conditions that  are conducive to current agricultural production.
+
+Chunk 13 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2290):
+(2009, 2010)110 estimate the direct effects of climate  change (changes in temperature and precipitation for rainfed crops  and temperature increases for irrigated crops) on the production of  different crops with and without the effect of CO2 fertilization under  a global mean warming of about 1.8°C above pre-industrial levels  by 2050.
+
+Chunk 14 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2291):
+Climate Change Impacts On Agricultural Yields.
+
+Chunk 15 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.2300):
+Economy-wide impacts of climate change on agriculture  in Sub-Saharan Africa. Camargo, S., & Sobel, A.
+
+--- Answer ---
+Climate change is expected to significantly affect agriculture by reducing the area suitable for cultivation, altering the growing season length, and lowering yield potential (World_Bank_Turn_Down_the_Heat.pdf). These impacts extend to crop farming, livestock production, and capture fisheries, posing severe risks (World_Bank_Turn_Down_the_Heat.pdf).
+
+Specifically, the projected impacts include:
+*   Reduced agricultural yields and production, leading to increased crop losses and damages for crops like maize, sorghum, wheat, millet, ground-nut, and cassava (World_Bank_Turn_Down_the_Heat.pdf).
+*   Severe drought impacts on livestock (World_Bank_Turn_Down_the_Heat.pdf).
+*   Warming shifts in climatic conditions that are currently conducive to agricultural production (World_Bank_Turn_Down_the_Heat.pdf).
+*   Suffering from combined effects of unstable water supply, sea-level rise, and rising temperatures (World_Bank_Turn_Down_the_Heat.pdf).
+*   High dependence on precipitation combined with crop sensitivities to maximum temperatures during the growing season makes agricultural productivity critically vulnerable (World_Bank_Turn_Down_the_Heat.pdf).
+*   In South Asia, climate change is projected to have a significant and often adverse impact on agricultural production, its development, and derived economic benefits (World_Bank_Turn_Down_the_Heat.pdf).
+*   These impacts on agricultural yields and production are also expected to have direct implications for food prices and human well-being (World_Bank_Turn_Down_the_Heat.pdf).
+
+============================================================
+Test 3: fact
+Question: Who authored or signed the report?
+
+Total chunks retrieved: 40
+
+--- Top Retrieved Chunks ---
+
+Chunk 1 (source=hdr2023-24reporten.pdf | dist=0.4882):
+https://​ www.who.int/publications/i/item/9789240068759.
+
+Chunk 2 (source=hdr2023-24reporten.pdf | dist=0.4936):
+The Report was possible only be­ cause of the encouragement, generosity  and contributions of so many, recognized  only imperfectly and partially in these  acknowledgments. The members of the Advisory Board are  recognized next to the report team, given  their fundamental contributions to the  framing and analysis in the report.
+
+Chunk 3 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.4968):
+The report benefited greatly from scientific peer reviewers.
+
+Chunk 4 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.5678):
+P., & Co-Authors.
+
+Chunk 5 (source=hdr2023-24reporten.pdf | dist=0.5902):
+Any errors or omissions are the authors’ responsibility.
+
+Chunk 6 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.5903):
+Reproduced with permission of  ANNUAL REVIEWS in the format Republish in a book via Copyright Clearance  Center.
+
+Chunk 7 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.5936):
+For example, recent work by Van Vliet et  al.
+
+Chunk 8 (source=hdr2023-24reporten.pdf | dist=0.5982):
+The Financial Times Special Report, 19 January. Woolcock, M., and Narayan, D.
+
+Chunk 9 (source=hdr2023-24reporten.pdf | dist=0.6071):
+“Address by Secretary- General Dag Hammarskjöld at University of California  Convocation, Berkeley, California, Thursday, May 13,  1954, at 10:00 a.m.
+
+Chunk 10 (source=hdr2023-24reporten.pdf | dist=0.6143):
+“Collective Action: Fifty Years Later.”  Public Choice 164(3): 195–216. Sandler, T.
+
+Chunk 11 (source=hdr2023-24reporten.pdf | dist=0.6171):
+It shifts us out of zero-sum  tribalism that the Report recognizes as a problem and  into a frame of mind that rightly matches shared ac­ tion to shared problems, without assuming that all  disputes will dissipate or that diverging interests will  not persist.
+
+Chunk 12 (source=hdr2023-24reporten.pdf | dist=0.6195):
+“In­ centives for Reporting Disease Outbreaks.” PloS One  9(3): e90290. Lazer, D.
+
+Chunk 13 (source=hdr2023-24reporten.pdf | dist=0.6213):
+New York, NY: Henry Holt  and Co. 250 HUMAN DEVELOPMENT REPORT 2023/2024 Maor, E.
+
+Chunk 14 (source=hdr2023-24reporten.pdf | dist=0.6215):
+Prinzing 1916. 6.
+
+Chunk 15 (source=hdr2023-24reporten.pdf | dist=0.6237):
+“Note to  Correspondents – on a United Nations Framework  Convention on International Tax Cooperation.” 30  November. https://www.un.org/sg/en/content/sg/note​ -correspondents/2023-11-30/note-correspondents​ -%E2%80%93-united-nations-framework-convention​ -international-tax-cooperation. United Nations Statistics Division.
+
+--- Answer ---
+The provided documents mention "authors" as being responsible for any errors or omissions in the report, and also refer to a "report team," an "Advisory Board," and a "Statistical Advisory Panel" for their contributions (hdr2023-24reporten.pdf). However, the specific names of the individuals who authored or signed the report are not listed.
+
+Not found in documents.
+
+============================================================
+Test 4: numeric
+Question: Which country ranks highest in the development report?
+
+Total chunks retrieved: 40
+
+--- Top Retrieved Chunks ---
+
+Chunk 1 (source=hdr2023-24reporten.pdf | dist=0.4085):
+Countries included in aggregates for Organisation  for Economic Co-operation and Development are listed at http://www.oecd.org/about/membersandpartners/list​ -oecd-member-countries.htm. 306 HUMAN DEVELOPMENT REPORT 2023/2024 Note: Statistical references relate to statistical material  presented in this Statistical Annex and in the full set  of statistical tables posted at https://hdr.undp.org/en​ /human-development-report-2023-24. Barro, R.
+
+Chunk 2 (source=hdr2023-24reporten.pdf | dist=0.4417):
+Column 3: CEDLAS and World Bank 2023, ICF Macro Demo­ graphic and Health Surveys, UNESCO Institute for Statistics  2023 and UNICEF Multiple Indicator Cluster Surveys. Column 4: Barro and Lee 2018, ICF Macro Demographic and  Health Surveys, OECD 2023, UNESCO Institute for Statistics  2023 and UNICEF Multiple Indicator Cluster Surveys. Column 5: IMF 2023, UNDESA 2023, United Nations Statistics  Division 2023 and World Bank 2023. Column 6: Calculated based on data in columns 1 and 5. TABLE 1 278 HUMAN DEVELOPMENT REPORT 2023/2024 HDI RANK Human Development Index (HDI) Change in  HDI rank Average annual HDI growth Value (%) 1990 2000 2010 2015 2019 2020 2021 2022 2015–2022a 1990–2000 2000–2010 2010–2022 1990–2022 Very high human development 1 Switzerland 0.850 0.885 0.940 0.952 0.960 0.957 0.965 0.967 0 0.40 0.60 0.24 0.40 2 Norway 0.845 0.914 0.938 0.952 0.961 0.963 0.964 0.966 –1 0.79 0.26 0.25 0.42 3 Iceland 0.834 0.895 0.927 0.948 0.958 0.955 0.957 0.959 0 0.71 0.35 0.28 0.44 4 Hong Kong, China (SAR) 0.739 0.831 0.914 0.936 0.953 0.955 0.959 0.956 2 1.18 0.96 0.38 0.81 5 Denmark 0.839 0.890 0.913 0.936 0.946 0.946 0.947 0.952 1 0.59 0.26 0.35 0.40 5 Sweden 0.808 0.903 0.910 0.937 0.947 0.944 0.949 0.952 0 1.12 0.08 0.38 0.51 7 Germany 0.828 0.890 0.929 0.941 0.951 0.948 0.948 0.950 –3 0.72 0.43 0.19 0.43 7 Ireland 0.743 0.851 0.908 0.924 0.942 0.945 0.946 0.950 8 1.37 0.65 0.38 0.77 9 Singapore 0.780 0.863 0.921 0.935 0.945 0.942 0.942 0.949 –1 1.02 0.65 0.25 0.61 10 Australia 0.864 0.896 0.924 0.933 0.941 0.948 0.949 0.946 –1 0.36 0.31 0.20 0.28 10 Netherlands 0.847 0.892 0.917 0.932 0.941 0.938 0.941 0.946 1 0.52 0.28 0.26 0.35 12 Belgium 0.814 0.884 0.913 0.924 0.936 0.930 0.938 0.942 3 0.83 0.32 0.26 0.46 12 Finland 0.811 0.887 0.912 0.930 0.939 0.939 0.941 0.942 0 0.90 0.28 0.27 0.47 12 Liechtenstein .. 0.871 0.916 0.926 0.940 0.933 0.936 0.942 2 .. 0.51 0.23 .. 15 United Kingdom 0.804 0.863 0.913 0.923 0.933 0.920 0.931 0.940 3 0.71 0.56 0.24 0.49 16 New Zealand 0.812 0.894 0.924 0.933 0.937 0.935 0.936 0.939 –7 0.97 0.33 0.13 0.46 17 United Arab Emirates 0.717 0.790 0.828 0.860 0.933 0.930 0.931 0.937 19 0.97 0.47 1.04 0.84 18 Canada 0.861 0.890 0.911 0.927 0.932 0.928 0.934 0.935 –5 0.33 0.23 0.22 0.26 19 Korea (Republic of) 0.731 0.824 0.890 0.908 0.922 0.922 0.926 0.929 3 1.20 0.77 0.36 0.75 20 Luxembourg 0.793 0.864 0.912 0.914 0.925 0.921 0.927 0.927 –1 0.86 0.54 0.14 0.49 20 United States 0.875 0.894 0.916 0.924 0.933 0.923 0.921 0.927 –5 0.22 0.24 0.10 0.18 22 Austria 0.823 0.870 0.903 0.910 0.920 0.916 0.920 0.926 –1 0.56 0.37 0.21 0.37 22 Slovenia .. 0.823 0.890 0.903 0.918 0.910 0.916 0.926 1 .. 0.79 0.33 .. 24 Japan 0.846 0.883 0.903 0.913 0.918 0.917 0.920 0.920 –4 0.43 0.22 0.16 0.26 25 Israel 0.781 0.835 0.887 0.899 0.909 0.906 0.911 0.915 –1 0.67 0.61 0.26 0.50 25 Malta 0.726 0.779 0.862 0.887 0.905 0.901 0.912 0.915 3 0.71 1.02 0.50 0.73 27 Spain 0.762 0.828 0.868 0.889 0.904 0.894 0.904 0.911 0 0.83 0.47 0.40 0.56 28 France 0.790 0.844 0.880 0.893 0.905 0.900 0.906 0.910 –3 0.66 0.42 0.28 0.44 29 Cyprus 0.733 0.797 0.859 0.874 0.901 0.900 0.901 0.907 3 0.84 0.75 0.45 0.67 30 Italy 0.780 0.842 0.880 0.881 0.899 0.892 0.899 0.906 0 0.77 0.44 0.24 0.47 31 Estonia 0.741 0.798 0.864 0.883 0.893 0.891 0.890 0.899 –2 0.74 0.80 0.33 0.61 32 Czechia 0.748 0.810 0.872 0.891 0.896 0.891 0.891 0.895 –6 0.80 0.74 0.22 0.56 33 Greece 0.762 0.818 0.874 0.881 0.890 0.887 0.887 0.893 –3 0.71 0.66 0.18 0.50 34 Bahrain 0.733 0.775 0.807 0.859 0.888 0.884 0.884 0.888 3 0.56 0.41 0.80 0.60 35 Andorra .. 0.815 0.863 0.856 0.865 0.843 0.855 0.884 3 .. 0.57 0.20 .. 36 Poland 0.715 0.794 0.845 0.869 0.880 0.874 0.876 0.881 –2 1.05 0.62 0.35 0.65 37 Latvia 0.732 0.761 0.827 0.853 0.873 0.873 0.865 0.879 2 0.39 0.84 0.51 0.57 37 Lithuania 0.740 0.769 0.846 0.865 0.886 0.880 0.875 0.879 –2 0.39 0.96 0.32 0.54 39 Croatia .. 0.764 0.824 0.844 0.866 0.860 0.867 0.878 6 .. 0.76 0.53 .. 40 Qatar 0.764 0.793 0.829 0.852 0.869 0.863 0.864 0.875 0 0.37 0.44 0.45 0.42 40 Saudi Arabia 0.699 0.746 0.805 0.842 0.862 0.861 0.867 0.875 6 0.65 0.76 0.70 0.70 42 Portugal 0.703 0.793 0.831 0.850 0.864 0.861 0.865 0.874 0 1.21 0.47 0.42 0.68 43 San Marino 0.841 0.875 0.901 0.872 0.861 0.844 0.853 0.867 –10 0.40 0.29 –0.32 0.10 44 Chile 0.705 0.763 0.813 0.846 0.859 0.849 0.856 0.860 0 0.79 0.64 0.47 0.62 45 Slovakia .. 0.761 0.841 0.852 0.863 0.860 0.852 0.855 –5 .. 1.00 0.14 .. 45 Türkiye 0.598 0.669 0.750 0.821 0.842 0.835 0.841 0.855 9 1.13 1.15 1.10 1.12 47 Hungary 0.721 0.773 0.829 0.839 0.854 0.849 0.846 0.851 0 0.70 0.70 0.22 0.52 48 Argentina 0.724 0.780 0.834 0.850 0.853 0.841 0.844 0.849 –6 0.75 0.67 0.15 0.50 49 Kuwait 0.698 0.780 0.811 0.829 0.838 0.826 0.836 0.847 0 1.12 0.39 0.36 0.61 50 Montenegro .. .. 0.806 0.827 0.841 0.832 0.840 0.844 1 .. .. 0.38 .. 51 Saint Kitts and Nevis .. .. 0.790 0.829 0.838 0.832 0.832 0.838 –2 .. .. 0.49 .. 52 Uruguay 0.702 0.754 0.785 0.807 0.818 0.820 0.814 0.830 8 0.72 0.40 0.47 0.52 53 Romania 0.709 0.721 0.813 0.813 0.834 0.828 0.825 0.827 3 0.17 1.21 0.14 0.48 54 Antigua and Barbuda .. .. 0.808 0.818 0.831 0.820 0.819 0.826 1 .. .. 0.18 .. 55 Brunei Darussalam 0.779 0.789 0.825 0.832 0.827 0.827 0.824 0.823 –7 0.13 0.45 –0.02 0.17 56 Russian Federation 0.741 0.733 0.797 0.823 0.839 0.826 0.818 0.821 –3 –0.11 0.84 0.25 0.32 57 Bahamas 0.760 0.788 0.800 0.807 0.802 0.798 0.799 0.820 3 0.36 0.15 0.21 0.24 57 Panama 0.672 0.722 0.775 0.802 0.820 0.809 0.813 0.820 5 0.72 0.71 0.47 0.62 59 Oman .. 0.702 0.798 0.824 0.841 0.823 0.810 0.819 –7 .. 1.29 0.22 .. 60 Georgia .. 0.694 0.763 0.798 0.816 0.807 0.809 0.814 4 .. 0.95 0.54 .. 60 Trinidad and Tobago 0.656 0.708 0.785 0.812 0.813 0.815 0.804 0.814 –3 0.77 1.04 0.30 0.68 62 Barbados 0.728 0.760 0.792 0.798 0.806 0.803 0.803 0.809 2 0.43 0.41 0.18 0.33 TABLE 2 Human Development Index trends, 1990–2022 Continued → 279 TABLE 2 / HUMAN DEVELOPMENT INDEX TRENDS, 1990–2022 HDI RANK Human Development Index (HDI) Change in  HDI rank Average annual HDI growth Value (%) 1990 2000 2010 2015 2019 2020 2021 2022 2015–2022a 1990–2000 2000–2010 2010–2022 1990–2022 63 Malaysia 0.649 0.726 0.768 0.792 0.805 0.802 0.798 0.807 6 1.13 0.56 0.41 0.68 64 Costa Rica 0.659 0.709 0.769 0.792 0.811 0.811 0.804 0.806 5 0.73 0.82 0.39 0.63 65 Serbia .. 0.689 0.768 0.794 0.812 0.806 0.804 0.805 3 .. 1.09 0.39 .. 66 Thailand 0.581 0.663 0.743 0.789 0.801 0.800 0.797 0.803 6 1.33 1.15 0.65 1.02 67 Kazakhstan 0.672 0.680 0.766 0.799 0.810 0.806 0.801 0.802 –4 0.12 1.20 0.38 0.55 67 Seychelles .. 0.755 0.774 0.797 0.808 0.799 0.795 0.802 –1 .. 0.25 0.30 .. 69 Belarus .. 0.708 0.790 0.809 0.810 0.800 0.801 0.801 –11 .. 1.10 0.12 .. High human development 70 Bulgaria 0.698 0.723 0.790 0.809 0.813 0.802 0.796 0.799 –12 0.35 0.89 0.09 0.42 71 Palau .. 0.747 0.775 0.782 0.792 0.794 0.802 0.797 3 .. 0.37 0.23 .. 72 Mauritius 0.620 0.682 0.755 0.791 0.806 0.792 0.790 0.796 –1 0.96 1.02 0.44 0.78 73 Grenada .. .. 0.779 0.786 0.790 0.786 0.788 0.793 0 .. .. 0.15 .. 74 Albania 0.649 0.678 0.766 0.797 0.800 0.784 0.785 0.789 –8 0.44 1.23 0.25 0.61 75 China 0.482 0.586 0.698 0.741 0.775 0.781 0.785 0.788 18 1.97 1.76 1.02 1.55 76 Armenia 0.658 0.656 0.739 0.769 0.789 0.769 0.774 0.786 2 –0.03 1.20 0.52 0.56 77 Mexico 0.666 0.709 0.747 0.769 0.781 0.757 0.757 0.781 1 0.63 0.52 0.37 0.50 78 Iran (Islamic Republic of) 0.613 0.692 0.756 0.782 0.785 0.779 0.776 0.780 –4 1.22 0.89 0.26 0.76 78 Sri Lanka 0.641 0.689 0.735 0.760 0.775 0.777 0.783 0.780 6 0.72 0.65 0.50 0.62 80 Bosnia and Herzegovina .. 0.656 0.718 0.757 0.780 0.776 0.776 0.779 7 .. 0.91 0.68 .. 81 Saint Vincent and the Grenadines .. 0.691 0.756 0.777 0.789 0.785 0.773 0.772 –5 .. 0.90 0.17 .. 82 Dominican Republic 0.579 0.646 0.707 0.739 0.765 0.760 0.756 0.766 12 1.10 0.91 0.67 0.88 83 Ecuador 0.645 0.684 0.736 0.764 0.758 0.734 0.746 0.765 –1 0.59 0.74 0.32 0.53 83 North Macedonia .. 0.676 0.746 0.777 0.787 0.766 0.764 0.765 –7 .. 0.99 0.21 .. 85 Cuba 0.684 0.694 0.779 0.765 0.766 0.759 0.742 0.764 –4 0.15 1.16 –0.16 0.35 86 Moldova (Republic of) 0.688 0.655 0.716 0.749 0.773 0.765 0.767 0.763 5 –0.49 0.89 0.53 0.32 87 Maldives .. 0.635 0.692 0.728 0.753 0.737 0.753 0.762 13 .. 0.86 0.81 .. 87 Peru 0.620 0.675 0.725 0.758 0.774 0.758 0.755 0.762 –2 0.85 0.72 0.42 0.65 89 Azerbaijan .. 0.635 0.733 0.751 0.762 0.722 0.738 0.760 1 .. 1.45 0.30 .. 89 Brazil 0.620 0.668 0.722 0.752 0.764 0.758 0.756 0.760 0 0.75 0.78 0.43 0.64 91 Colombia 0.614 0.672 0.732 0.758 0.768 0.756 0.752 0.758 –6 0.91 0.86 0.29 0.66 92 Libya 0.724 0.746 0.774 0.749 0.756 0.737 0.746 0.746 –1 0.30 0.37 –0.31 0.09 93 Algeria 0.593 0.652 0.721 0.736 0.742 0.730 0.740 0.745 5 0.95 1.01 0.27 0.72 94 Turkmenistan .. .. 0.699 0.725 0.732 0.731 0.740 0.744 7 .. .. 0.52 .. 95 Guyana 0.496 0.570 0.650 0.686 0.711 0.727 0.721 0.742 27 1.40 1.32 1.11 1.27 96 Mongolia 0.579 0.595 0.700 0.739 0.749 0.740 0.730 0.741 –2 0.27 1.64 0.48 0.77 97 Dominica .. 0.721 0.735 0.719 0.745 0.738 0.737 0.740 8 .. 0.19 0.06 .. 98 Tonga 0.640 0.679 0.709 0.723 0.740 0.742 0.738 0.739 5 0.59 0.43 0.35 0.45 99 Jordan 0.622 0.681 0.727 0.738 0.744 0.740 0.736 0.736 –3 0.91 0.66 0.10 0.53 100 Ukraine 0.731 0.698 0.766 0.764 0.774 0.762 0.755 0.734 –18 –0.46 0.93 –0.35 0.01 101 Tunisia 0.566 0.651 0.713 0.724 0.740 0.734 0.729 0.732 1 1.41 0.91 0.22 0.81 102 Marshall Islands .. .. .. 0.688 0.722 0.727 0.729 0.731 17 .. .. .. .. 102 Paraguay 0.604 0.656 0.700 0.738 0.746 0.742 0.730 0.731 –6 0.83 0.65 0.36 0.60 104 Fiji 0.630 0.669 0.699 0.716 0.730 0.722 0.715 0.729 2 0.60 0.44 0.35 0.46 105 Egypt 0.567 0.629 0.667 0.695 0.724 0.729 0.726 0.728 11 1.04 0.59 0.73 0.78 106 Uzbekistan .. 0.603 0.675 0.701 0.725 0.716 0.721 0.727 6 .. 1.13 0.62 .. 107 Viet Nam 0.492 0.599 0.676 0.697 0.717 0.726 0.718 0.726 7 1.99 1.22 0.60 1.22 108 Saint Lucia 0.666 0.692 0.731 0.736 0.733 0.724 0.717 0.725 –10 0.38 0.55 –0.07 0.27 109 Lebanon .. .. 0.749 0.756 0.760 0.742 0.725 0.723 –21 .. .. –0.29 .. 110 South Africa 0.635 0.633 0.675 0.721 0.741 0.722 0.721 0.717 –6 –0.03 0.64 0.50 0.38 111 Palestine, State of .. .. 0.688 0.710 0.739 0.715 0.715 0.716 –2 .. .. 0.33 .. 112 Indonesia 0.526 0.597 0.667 0.698 0.718 0.712 0.707 0.713 1 1.27 1.11 0.56 0.96 113 Philippines 0.598 0.635 0.673 0.696 0.714 0.705 0.692 0.710 2 0.60 0.58 0.45 0.54 114 Botswana 0.587 0.581 0.652 0.688 0.703 0.701 0.680 0.708 5 –0.10 1.16 0.69 0.59 115 Jamaica 0.664 0.657 0.711 0.712 0.712 0.707 0.704 0.706 –7 –0.11 0.79 –0.06 0.19 116 Samoa .. 0.672 0.704 0.710 0.712 0.712 0.708 0.702 –7 .. 0.47 –0.02 .. 117 Kyrgyzstan 0.637 0.617 0.661 0.689 0.699 0.691 0.696 0.701 1 –0.32 0.69 0.49 0.30 118 Belize 0.609 0.657 0.720 0.714 0.718 0.705 0.698 0.700 –11 0.76 0.92 –0.23 0.44 Medium human development 119 Venezuela (Bolivarian Republic of) 0.657 0.699 0.759 0.766 0.720 0.691 0.690 0.699 –39 0.62 0.83 –0.68 0.19 120 Bolivia (Plurinational State of) 0.546 0.625 0.661 0.688 0.715 0.691 0.691 0.698 –1 1.36 0.56 0.45 0.77 120 Morocco 0.448 0.525 0.604 0.656 0.684 0.683 0.688 0.698 5 1.60 1.41 1.21 1.40 122 Nauru .. .. 0.559 0.642 0.680 0.689 0.693 0.696 9 .. .. 1.84 .. 123 Gabon 0.599 0.626 0.656 0.692 0.702 0.704 0.687 0.693 –6 0.44 0.47 0.46 0.46 Continued → TABLE 2 280 HUMAN DEVELOPMENT REPORT 2023/2024 TABLE 2 HDI RANK Human Development Index (HDI) Change in  HDI rank Average annual HDI growth Value (%) 1990 2000 2010 2015 2019 2020 2021 2022 2015–2022a 1990–2000 2000–2010 2010–2022 1990–2022 124 Suriname .. .. 0.696 0.707 0.710 0.702 0.689 0.690 –13 .. .. –0.07 .. 125 Bhutan .. .. 0.582 0.625 0.668 0.675 0.677 0.681 10 .. .. 1.32 .. 126 Tajikistan 0.616 0.548 0.631 0.651 0.668 0.656 0.677 0.679 2 –1.16 1.42 0.61 0.30 127 El Salvador 0.519 0.609 0.657 0.663 0.676 0.666 0.669 0.674 –4 1.61 0.76 0.21 0.82 128 Iraq 0.497 0.583 0.629 0.656 0.678 0.661 0.667 0.673 –3 1.61 0.76 0.57 0.95 129 Bangladesh 0.399 0.491 0.558 0.604 0.646 0.657 0.662 0.670 12 2.10 1.29 1.54 1.63 130 Nicaragua 0.487 0.563 0.611 0.644 0.661 0.652 0.665 0.669 0 1.46 0.82 0.76 1.00 131 Cabo Verde .. 0.590 0.649 0.658 0.667 0.649 0.650 0.661 –7 .. 0.96 0.15 .. 132 Tuvalu 0.564 0.599 0.623 0.656 0.654 0.655 0.653 0.653 –7 0.60 0.39 0.39 0.46 133 Equatorial Guinea .. 0.511 0.609 0.648 0.653 0.650 0.647 0.650 –4 .. 1.77 0.54 .. 134 India 0.434 0.490 0.572 0.619 0.638 0.638 0.633 0.644 4 1.22 1.56 0.99 1.24 135 Micronesia (Federated States of) .. 0.637 0.644 0.642 0.640 0.636 0.634 0.634 –4 .. 0.11 –0.13 .. 136 Guatemala 0.490 0.551 0.613 0.629 0.645 0.638 0.630 0.629 –3 1.18 1.07 0.21 0.78 137 Kiribati .. 0.547 0.584 0.625 0.636 0.629 0.627 0.628 –2 .. 0.66 0.61 .. 138 Honduras 0.513 0.553 0.596 0.610 0.629 0.621 0.620 0.624 1 0.75 0.75 0.38 0.61 139 Lao People’s Democratic Republic 0.408 0.473 0.557 0.604 0.617 0.616 0.615 0.620 2 1.49 1.65 0.90 1.32 140 Vanuatu .. .. 0.578 0.592 0.614 0.612 0.614 0.614 4 .. .. 0.50 .. 141 Sao Tome and Principe 0.480 0.498 0.553 0.595 0.608 0.609 0.609 0.613 2 0.37 1.05 0.86 0.77 142 Eswatini (Kingdom of) 0.546 0.465 0.498 0.577 0.623 0.622 0.612 0.610 5 –1.59 0.69 1.70 0.35 142 Namibia 0.595 0.549 0.584 0.627 0.638 0.634 0.616 0.610 –8 –0.80 0.62 0.36 0.08 144 Myanmar 0.333 0.407 0.506 0.557 0.608 0.615 0.599 0.608 10 2.03 2.20 1.54 1.90 145 Ghana 0.445 0.500 0.571 0.586 0.599 0.601 0.600 0.602 1 1.17 1.34 0.44 0.95 146 Kenya 0.480 0.487 0.545 0.575 0.604 0.599 0.596 0.601 2 0.14 1.13 0.82 0.71 146 Nepal 0.395 0.461 0.543 0.568 0.598 0.593 0.591 0.601 3 1.56 1.65 0.85 1.32 148 Cambodia 0.379 0.431 0.542 0.564 0.596 0.596 0.596 0.600 2 1.29 2.32 0.85 1.45 149 Congo 0.541 0.509 0.581 0.610 0.596 0.598 0.598 0.593 –10 –0.61 1.33 0.17 0.29 150 Angola .. 0.380 0.516 0.591 0.597 0.594 0.590 0.591 –5 .. 3.11 1.14 .. 151 Cameroon 0.440 0.426 0.515 0.562 0.586 0.585 0.581 0.587 1 –0.32 1.92 1.10 0.90 152 Comoros .. 0.458 0.524 0.556 0.584 0.588 0.585 0.586 3 .. 1.36 0.94 .. 153 Zambia 0.417 0.418 0.528 0.563 0.574 0.569 0.565 0.569 –2 0.02 2.36 0.63 0.98 154 Papua New Guinea 0.394 0.456 0.497 0.540 0.562 0.567 0.564 0.568 5 1.47 0.86 1.12 1.15 155 Timor-Leste .. 0.495 0.639 0.621 0.627 0.633 0.574 0.566 –18 .. 2.59 –1.01 .. 156 Solomon Islands .. 0.488 0.553 0.562 0.568 0.566 0.564 0.562 –4 .. 1.26 0.13 .. 157 Syrian Arab Republic 0.563 0.587 0.661 0.552 0.564 0.561 0.558 0.557 –1 0.42 1.19 –1.42 –0.03 158 Haiti 0.441 0.485 0.449 0.549 0.559 0.557 0.551 0.552 –1 0.96 –0.77 1.74 0.70 159 Uganda 0.329 0.392 0.500 0.525 0.544 0.545 0.545 0.550 2 1.77 2.46 0.80 1.62 159 Zimbabwe 0.479 0.426 0.481 0.544 0.560 0.554 0.549 0.550 –1 –1.17 1.22 1.12 0.43 Low human development 161 Nigeria .. .. 0.488 0.520 0.537 0.539 0.542 0.548 2 .. .. 0.97 .. 161 Rwanda 0.320 0.328 0.485 0.509 0.531 0.535 0.539 0.548 5 0.25 3.99 1.02 1.70 163 Togo 0.399 0.436 0.469 0.510 0.536 0.540 0.545 0.547 2 0.89 0.73 1.29 0.99 164 Mauritania 0.397 0.461 0.508 0.536 0.552 0.539 0.538 0.540 –4 1.51 0.98 0.51 0.97 164 Pakistan 0.394 0.434 0.496 0.525 0.537 0.536 0.537 0.540 –3 0.97 1.34 0.71 0.99 166 Côte d’Ivoire 0.425 0.454 0.470 0.501 0.529 0.530 0.530 0.534 4 0.66 0.35 1.07 0.72 167 Tanzania (United Republic of) 0.366 0.396 0.493 0.507 0.533 0.535 0.529 0.532 2 0.79 2.22 0.64 1.18 168 Lesotho 0.479 0.456 0.470 0.508 0.528 0.530 0.522 0.521 0 –0.49 0.30 0.86 0.26 169 Senegal 0.371 0.388 0.470 0.501 0.514 0.514 0.512 0.517 1 0.45 1.94 0.80 1.04 170 Sudan 0.322 0.420 0.489 0.514 0.521 0.518 0.516 0.516 –6 2.69 1.53 0.45 1.48 171 Djibouti .. 0.330 0.422 0.473 0.508 0.512 0.512 0.515 4 .. 2.49 1.67 .. 172 Malawi 0.299 0.378 0.461 0.498 0.514 0.512 0.509 0.508 1 2.37 2.00 0.81 1.67 173 Benin 0.350 0.412 0.481 0.509 0.506 0.501 0.502 0.504 –7 1.64 1.56 0.39 1.15 174 Gambia 0.323 0.392 0.449 0.467 0.492 0.492 0.490 0.495 5 1.95 1.37 0.82 1.34 175 Eritrea .. .. 0.458 0.473 0.487 0.490 0.490 0.493 0 .. .. 0.62 .. 176 Ethiopia .. 0.286 0.409 0.455 0.485 0.489 0.489 0.492 5 .. 3.64 1.55 .. 177 Liberia .. 0.434 0.460 0.472 0.485 0.483 0.484 0.487 0 .. 0.58 0.48 .. 177 Madagascar .. 0.438 0.488 0.499 0.498 0.486 0.484 0.487 –5 .. 1.09 –0.02 .. 179 Guinea-Bissau .. .. 0.441 0.470 0.488 0.482 0.482 0.483 –1 .. .. 0.76 .. 180 Congo (Democratic Republic of the) 0.377 0.376 0.424 0.457 0.476 0.477 0.475 0.481 0 –0.03 1.21 1.06 0.76 181 Guinea 0.270 0.345 0.415 0.449 0.470 0.471 0.467 0.471 2 2.48 1.86 1.06 1.75 182 Afghanistan 0.284 0.340 0.449 0.479 0.492 0.488 0.473 0.462 –8 1.82 2.82 0.24 1.53 183 Mozambique 0.239 0.303 0.407 0.445 0.465 0.467 0.459 0.461 1 2.40 2.99 1.04 2.07 184 Sierra Leone 0.314 0.319 0.416 0.438 0.457 0.453 0.456 0.458 1 0.16 2.69 0.80 1.19 185 Burkina Faso .. 0.296 0.372 0.413 0.446 0.446 0.445 0.438 2 .. 2.31 1.37 .. Continued → 281 TABLE 2 / HUMAN DEVELOPMENT INDEX TRENDS, 1990–2022 HDI RANK Human Development Index (HDI) Change in  HDI rank Average annual HDI growth Value (%) 1990 2000 2010 2015 2019 2020 2021 2022 2015–2022a 1990–2000 2000–2010 2010–2022 1990–2022 186 Yemen 0.357 0.434 0.496 0.455 0.430 0.430 0.425 0.424 –5 1.97 1.34 –1.30 0.54 187 Burundi 0.285 0.298 0.404 0.420 0.423 0.419 0.419 0.420 –1 0.45 3.09 0.32 1.22 188 Mali 0.236 0.315 0.406 0.409 0.421 0.407 0.408 0.410 0 2.93 2.57 0.08 1.74 189 Chad .. 0.292 0.364 0.388 0.398 0.396 0.393 0.394 0 .. 2.23 0.66 .. 189 Niger 0.212 0.260 0.336 0.367 0.390 0.391 0.389 0.394 2 2.06 2.60 1.34 1.96 191 Central African Republic 0.333 0.319 0.357 0.367 0.391 0.389 0.387 0.387 0 –0.43 1.13 0.67 0.47 192 South Sudan .. .. 0.406 0.381 0.391 0.386 0.381 0.381 –2 .. .. –0.53 .. 193 Somalia .. .. .. .. .. .. .. 0.380 .. .. .. .. .. Other countries or territories Korea (Democratic People’s Rep.
+
+Chunk 3 (source=hdr2023-24reporten.pdf | dist=0.4464):
+.. .. Human development groups Very high human development 0.902 79.3 16.6  12.3  44,958  — — High human development 0.764 75.2 14.5  8.6  15,484  — — Medium human development 0.640 68.0 12.3  6.7  6,444  — — Low human development 0.517 61.6 9.3  4.7  3,186  — — Developing countries 0.694 70.5 12.5  7.6  11,125  — — Regions Arab States 0.704 71.3 11.9  7.8  14,391  — — East Asia and the Pacific 0.766 76.2 14.5  8.2  16,138  — — Europe and Central Asia 0.802 73.6 15.5  10.6  19,763  — — Latin America and the Caribbean 0.763 73.7 14.8  9.0  15,109  — — South Asia 0.641 68.4 11.9  6.6  6,972  — — Sub-Saharan Africa 0.549 60.6 10.3  6.0  3,666  — — Least developed countries 0.542 64.9 10.1  5.0  3,006  — — Small island developing states 0.730 71.6 12.6  8.6  16,379  — — Organisation for Economic Co‑operation  and Development 0.906 80.1 16.6  12.2  46,318  — — World 0.739 72.0 13.0  8.7  17,254  — — 277 TABLE 1 / HUMAN DEVELOPMENT INDEX AND ITS COMPONENTS Notes a  Data refer to 2022 or the most recent year available. b  Based on countries for which a Human Development  Index value is calculated. c  Updated by HDRO based on data from UNESCO Insti­ tute for Statistics (2023). d  In calculating the HDI value, expected years of schooling  is capped at 18 years. e  In calculating the HDI value, GNI per capita is capped at  $75,000. f  Updated by HDRO using the mean years of schooling  trend of Austria and data from UNESCO Institute for  Statistics (2023). g  Estimated using the purchasing power parity (PPP) rate  and projected growth rate of Switzerland. h  Updated by HDRO based on data from OECD (2023)  and UNESCO Institute for Statistics (2023). i  Estimated using the PPP rate of Spain. j  Based on HDRO estimates using cross-country  regression. k  Updated by HDRO based on data from UNESCO  Institute for Statistics (2023) and estimates using cross- country regression. l  HDRO estimate based on data from IMF (2023), United  Nations Statistics Division (2023) and World Bank (2023). m  Refers to 2015 based on UNESCO Institute for Statistics  (2023). n  Refers to 2015 based on HDRO estimates using cross- country regression. o  Updated by HDRO based on data from UNESCO Insti­ tute for Statistics (2023) and United Nations Children’s  Fund (UNICEF) Multiple Indicator Cluster Surveys for  various years. p  Updated by HDRO based on data from Barro and Lee  (2018) and UNESCO Institute for Statistics (2023). q  HDRO estimate based on cross-country regression and  the projected growth rate from UNDESA (2023) and  United Nations Statistics Division (2023). r  Updated by HDRO based on data from Barro and Lee  (2018) and estimates using cross-country regression. s  Updated by HDRO based on data from CEDLAS and  World Bank (2023) and UNESCO Institute for Statistics  (2023). t  Updated by HDRO based on data from UNICEF Multiple  Indicator Cluster Surveys for various years. u  Updated by HDRO based on data from UNICEF Multiple  Indicator Cluster Surveys for various years and esti­ mates using cross-country regression. v  HDRO estimate based on data from IMF (2023) and  World Bank (2023). w  IMF 2023. x  Updated by HDRO based on data from ICF Macro  Demographic and Health Surveys for various years and  UNESCO Institute for Statistics (2023). y  Updated by HDRO based on data from ICF Macro De­ mographic and Health Surveys for various years. z  HDRO estimate based on data from UNDESA (2023),  United Nations Statistics Division (2023) and World Bank  (2023). aa  Refers to 2008 based on UNESCO Institute for Statistics  (2023). ab  In calculating the HDI value, life expectancy is capped at  85 years. Definitions Human Development Index (HDI): A composite index measur­ ing average achievement in three basic dimensions of human  development—a long and healthy life, knowledge and a decent  standard of living.
+
+Chunk 4 (source=hdr2023-24reporten.pdf | dist=0.4479):
+of) .. .. .. .. .. .. .. .. .. ... .. .. .. Monaco .. .. .. .. .. .. .. .. .. ... .. .. .. Human development groups Very high human development 0.785 0.828 0.870 0.889 0.901 0.895 0.896 0.902 — 0.53 0.50 0.30 0.44 High human development 0.560 0.626 0.703 0.736 0.760 0.759 0.760 0.764 — 1.12 1.17 0.70 0.98 Medium human development 0.443 0.497 0.574 0.615 0.635 0.634 0.630 0.640 — 1.16 1.45 0.91 1.16 Low human development 0.354 b 0.398 0.473 0.501 0.516 0.515 0.515 0.517 — 1.18 1.74 0.74 1.19 Developing countries 0.513 0.569 0.639 0.672 0.691 0.689 0.688 0.694 — 1.04 1.17 0.69 0.95 Regions Arab States 0.550 0.615 0.672 0.691 0.709 0.704 0.704 0.704 — 1.12 0.89 0.39 0.77 East Asia and the Pacific 0.507 0.594 0.689 0.728 0.757 0.760 0.761 0.766 — 1.60 1.49 0.89 1.30 Europe and Central Asia 0.663 0.680 0.746 0.782 0.802 0.792 0.797 0.802 — 0.25 0.93 0.61 0.60 Latin America and the Caribbean 0.637 0.686 0.735 0.758 0.768 0.755 0.754 0.763 — 0.74 0.69 0.31 0.57 South Asia 0.444 0.500 0.574 0.616 0.635 0.635 0.631 0.641 — 1.19 1.39 0.92 1.15 Sub-Saharan Africa 0.404 b 0.429 0.502 0.533 0.549 0.547 0.546 0.549 — 0.60 1.58 0.75 0.96 Least developed countries 0.354 0.408 0.487 0.518 0.540 0.542 0.540 0.542 — 1.43 1.79 0.90 1.34 Small island developing states 0.605 0.650 0.694 0.721 0.731 0.727 0.722 0.730 — 0.72 0.66 0.42 0.59 Organisation for Economic Co‑operation  and Development 0.796 0.842 0.878 0.894 0.905 0.897 0.899 0.906 — 0.56 0.42 0.26 0.41 World 0.601 0.645 0.698 0.724 0.739 0.736 0.735 0.739 — 0.71 0.79 0.48 0.65 TABLE 2 Notes For HDI values that are comparable across years and countries,  use this table or the interpolated data at http://hdr.undp.org/en​ /data, which present trends using consistent data. a  A positive value indicates an improvement in rank. b  Value reported with relaxed aggregation rule.
+
+Chunk 5 (source=hdr2023-24reporten.pdf | dist=0.4637):
+The table also presents the difference in  rankings by HDI value and gross national income per  capita, as well as the rank on the 2021 HDI, calculated  using the most recently revised historical data availa­ ble in 2023. Table 2, Human Development Index trends,  1990–2022, provides a time series of HDI values al­ lowing 2022 HDI values to be compared with those  for previous years.
+
+Chunk 6 (source=hdr2023-24reporten.pdf | dist=0.4668):
+For this reason countries  with the same HDI value at three decimal places are  listed with tied ranks. Sources and definitions Unless otherwise noted, the HDRO uses data from in­ ternational data agencies with the mandate, resourc­ es and expertise to collect national data on specific  indicators. Definitions of indicators and sources for original  data components are given at the end of each table,  with full source details in Statistical references. Methodology updates The 2023/2024 Report retains all the composite  indices from the family of human development  indices­—­the HDI, the Inequality-­adjusted Human  Development Index (IHDI), the Gender Develop­ ment Index (GDI), the Gender Inequality Index (GII),  the Multidimensional Poverty Index (MPI) and the  Planetary pressures-­adjusted Human Development  Index (PHDI).
+
+Chunk 7 (source=hdr2023-24reporten.pdf | dist=0.4697):
+In addition, the table shows each  country’s difference in rank on the HDI and the IHDI.
+
+Chunk 8 (source=hdr2023-24reporten.pdf | dist=0.4730):
+And  the global figure masks disturbing divergence across  countries: every Organisation for Economic Co-­ operation and Development country is projected  to have recovered, but only about half of the Least  4 HUMAN DEVELOPMENT REPORT 2023/2024 Developed Countries are projected to have done so  (figure S.2).
+
+Chunk 9 (source=hdr2023-24reporten.pdf | dist=0.4735):
+Columns 4 and 5  also use population data from UNDESA (2022). Columns 13 and 14: World Bank 2022. 300 HUMAN DEVELOPMENT REPORT 2023/2024 HDI RANK Human  Development  Index (HDI) Planetary pressures–adjusted HDI (PHDI) SDG 9.4 SDG 8.4, 12.2 Adjustment factor  for planetary  pressures Carbon dioxide  emissions per  capita (production) Carbon dioxide  emissions  (production) index Material footprint  per capita Material  footprint index Difference from  HDI valuea (%) Difference from  HDI ranka Value Value Value (tonnes) Value (tonnes) Value 2022 2022 2022 2022 2022 2021 2021 2022 2022 Very high human development 1 Switzerland 0.967 0.826 14.6 –6 0.854 4.1 0.946 33.6 0.761 2 Norway 0.966 0.808 16.4 –12 0.837 7.6 0.901 32.1 0.772 3 Iceland 0.959 0.806 16.0 –14 0.841 9.5 0.876 27.4 0.805 4 Hong Kong, China (SAR) 0.956 .. .. .. .. 4.4 0.943 .. .. 5 Denmark 0.952 0.839 11.9 2 0.881 5.1 0.934 24.2 0.828 5 Sweden 0.952 0.839 11.9 2 0.881 3.7 0.952 26.7 0.811 7 Germany 0.950 0.833 12.3 1 0.876 8.1 0.894 19.9 0.859 7 Ireland 0.950 0.814 14.3 –4 0.857 7.5 0.902 26.3 0.813 9 Singapore 0.949 0.745 21.5 –38 0.785 9.4 0.877 43.2 0.694 10 Australia 0.946 0.763 19.3 –29 0.807 14.9 0.805 26.9 0.809 10 Netherlands 0.946 0.796 15.9 –12 0.842 8.0 0.896 29.8 0.788 12 Belgium 0.942 0.803 14.8 –8 0.852 8.2 0.892 26.5 0.811 12 Finland 0.942 0.787 16.5 –12 0.835 6.9 0.911 33.9 0.760 12 Liechtenstein 0.942 .. .. .. .. 3.7 0.951 .. .. 15 United Kingdom 0.940 0.846 10.0 12 0.900 5.2 0.933 18.7 0.868 16 New Zealand 0.939 0.814 13.3 4 0.867 6.7 0.913 25.2 0.821 17 United Arab Emirates 0.937 0.688 26.6 –58 0.735 25.3 0.669 28.2 0.800 18 Canada 0.935 0.726 22.4 –40 0.776 14.1 0.816 37.2 0.736 19 Korea (Republic of) 0.929 0.775 16.6 –16 0.835 11.9 0.845 24.7 0.825 20 Luxembourg 0.927 0.685 26.1 –58 0.739 13.2 0.828 49.2 0.651 20 United States 0.927 0.740 20.2 –30 0.798 14.9 0.805 29.3 0.792 22 Austria 0.926 0.789 14.8 –2 0.852 7.4 0.903 28.0 0.801 22 Slovenia 0.926 0.832 10.2 14 0.898 6.2 0.920 17.4 0.877 24 Japan 0.920 0.809 12.1 10 0.879 8.5 0.889 18.5 0.869 25 Israel 0.915 0.780 14.8 –7 0.852 6.2 0.920 30.2 0.785 25 Malta 0.915 0.806 11.9 6 0.881 3.1 0.960 28.0 0.801 27 Spain 0.911 0.839 7.9 23 0.921 4.8 0.937 13.3 0.906 28 France 0.910 0.823 9.6 17 0.905 4.8 0.938 18.1 0.872 29 Cyprus 0.907 0.803 11.5 8 0.886 5.6 0.926 21.8 0.845 30 Italy 0.906 0.825 8.9 20 0.910 5.7 0.926 14.8 0.895 31 Estonia 0.899 0.766 14.8 –8 0.852 7.8 0.898 27.3 0.806 32 Czechia 0.895 0.782 12.6 3 0.874 9.2 0.880 18.6 0.868 33 Greece 0.893 0.809 9.4 19 0.906 5.5 0.928 16.2 0.885 34 Bahrain 0.888 0.673 24.2 –54 0.758 26.1 0.660 20.3 0.856 35 Andorra 0.884 .. .. .. .. 4.6 0.940 .. .. 36 Poland 0.881 0.780 11.5 3 0.885 8.6 0.887 16.5 0.883 37 Latvia 0.879 0.782 11.0 7 0.890 3.9 0.950 23.9 0.830 37 Lithuania 0.879 0.748 14.9 –10 0.851 5.0 0.935 32.8 0.767 39 Croatia 0.878 0.807 8.1 21 0.920 4.3 0.944 14.8 0.895 40 Qatar 0.875 0.450 48.6 –108 0.514 39.9 0.479 63.6 0.548 40 Saudi Arabia 0.875 0.690 21.1 –35 0.789 17.6 0.771 27.1 0.808 42 Portugal 0.874 0.807 7.7 24 0.924 3.9 0.949 14.3 0.898 43 San Marino 0.867 .. .. .. .. .. .. .. .. 44 Chile 0.860 0.786 8.6 16 0.914 4.6 0.940 15.8 0.888 45 Slovakia 0.855 0.776 9.2 9 0.907 6.5 0.916 14.2 0.899 45 Türkiye 0.855 0.783 8.4 15 0.916 5.3 0.930 13.8 0.902 47 Hungary 0.851 0.769 9.6 8 0.904 5.0 0.935 17.9 0.873 48 Argentina 0.849 0.782 7.9 17 0.921 4.2 0.945 14.5 0.897 49 Kuwait 0.847 0.580 31.5 –68 0.685 24.3 0.683 44.0 0.688 50 Montenegro 0.844 .. .. .. .. 3.7 0.952 .. .. 51 Saint Kitts and Nevis 0.838 .. .. .. .. 4.7 0.939 .. .. 52 Uruguay 0.830 0.784 5.5 21 0.945 2.4 0.969 11.2 0.921 53 Romania 0.827 0.759 8.2 6 0.917 4.0 0.948 16.0 0.887 54 Antigua and Barbuda 0.826 .. .. .. .. 6.4 0.916 .. .. 55 Brunei Darussalam 0.823 0.576 30.0 –69 0.700 25.4 0.669 37.8 0.731 56 Russian Federation 0.821 0.725 11.7 –8 0.883 11.8 0.846 11.4 0.919 57 Bahamas 0.820 0.744 9.3 3 0.907 5.1 0.933 16.7 0.882 57 Panama 0.820 0.773 5.7 16 0.943 2.7 0.965 11.1 0.921 59 Oman 0.819 0.593 27.6 –55 0.724 15.7 0.795 49.0 0.652 TABLE 7 Planetary pressures–adjusted Human Development Index Continued → 301 TABLE 7 / PLANETARY PRESSURES–ADJUSTED HUMAN DEVELOPMENT INDEX Continued → TABLE 7 HDI RANK Human  Development  Index (HDI) Planetary pressures–adjusted HDI (PHDI) SDG 9.4 SDG 8.4, 12.2 Adjustment factor  for planetary  pressures Carbon dioxide  emissions per  capita (production) Carbon dioxide  emissions  (production) index Material footprint  per capita Material  footprint index Difference from  HDI valuea (%) Difference from  HDI ranka Value Value Value (tonnes) Value (tonnes) Value 2022 2022 2022 2022 2022 2021 2021 2022 2022 60 Georgia 0.814 0.767 5.8 17 0.942 2.9 0.962 10.9 0.922 60 Trinidad and Tobago 0.814 .. .. .. .. 23.3 0.696 .. .. 62 Barbados 0.809 .. .. .. .. 4.4 0.943 .. .. 63 Malaysia 0.807 0.704 12.8 –11 0.872 8.3 0.892 20.8 0.852 64 Costa Rica 0.806 0.763 5.3 17 0.947 1.5 0.981 12.2 0.913 65 Serbia 0.805 0.732 9.1 3 0.909 6.0 0.921 14.5 0.897 66 Thailand 0.803 0.750 6.6 14 0.934 3.7 0.951 11.8 0.916 67 Kazakhstan 0.802 0.688 14.2 –15 0.858 13.3 0.827 15.6 0.889 67 Seychelles 0.802 .. .. .. .. 6.2 0.919 .. .. 69 Belarus 0.801 .. .. .. .. 6.4 0.917 .. .. High human development 70 Bulgaria 0.799 0.720 9.9 0 0.901 6.1 0.920 16.5 0.883 71 Palau 0.797 .. .. .. .. 12.3 0.839 .. .. 72 Mauritius 0.796 .. .. .. .. 3.1 0.959 .. .. 73 Grenada 0.793 .. .. .. .. 2.6 0.965 .. .. 74 Albania 0.789 0.747 5.3 15 0.947 1.7 0.978 11.7 0.917 75 China 0.788 0.679 13.8 –22 0.862 8.0 0.896 24.3 0.828 76 Armenia 0.786 0.752 4.3 20 0.957 2.5 0.967 7.4 0.948 77 Mexico 0.781 0.734 6.0 13 0.939 3.7 0.952 10.3 0.927 78 Iran (Islamic Republic of) 0.780 0.715 8.3 3 0.917 7.8 0.898 8.9 0.937 78 Sri Lanka 0.780 0.762 2.3 24 0.976 0.9 0.988 5.0 0.965 80 Bosnia and Herzegovina 0.779 0.710 8.9 3 0.911 6.1 0.920 13.9 0.901 81 Saint Vincent and the Grenadines 0.772 .. .. .. .. 2.3 0.970 .. .. 82 Dominican Republic 0.766 0.732 4.4 14 0.956 2.1 0.972 8.5 0.940 83 Ecuador 0.765 0.733 4.2 17 0.958 2.2 0.971 7.7 0.945 83 North Macedonia 0.765 0.715 6.5 7 0.935 3.7 0.952 11.6 0.917 85 Cuba 0.764 0.740 3.1 22 0.968 1.9 0.976 5.6 0.960 86 Moldova (Republic of) 0.763 0.731 4.2 16 0.958 1.8 0.976 8.5 0.939 87 Maldives 0.762 .. .. .. .. 3.3 0.957 .. .. 87 Peru 0.762 0.733 3.8 21 0.962 1.7 0.978 7.8 0.945 89 Azerbaijan 0.760 0.719 5.4 13 0.946 3.7 0.951 8.3 0.941 89 Brazil 0.760 0.702 7.6 7 0.924 2.3 0.970 17.1 0.879 91 Colombia 0.758 0.725 4.4 18 0.957 1.9 0.976 8.8 0.937 92 Libya 0.746 0.661 11.4 –19 0.886 9.5 0.876 14.6 0.896 93 Algeria 0.745 0.702 5.8 11 0.942 4.1 0.947 8.7 0.938 94 Turkmenistan 0.744 0.662 11.0 –15 0.890 11.0 0.856 10.7 0.924 95 Guyana 0.742 .. .. .. .. 4.4 0.942 .. .. 96 Mongolia 0.741 0.619 16.5 –23 0.836 11.4 0.851 25.3 0.820 97 Dominica 0.740 .. .. .. .. 2.1 0.973 .. .. 98 Tonga 0.739 .. .. .. .. 1.8 0.976 .. .. 99 Jordan 0.736 0.706 4.1 16 0.960 2.0 0.973 7.6 0.946 100 Ukraine 0.734 0.685 6.7 5 0.934 4.8 0.937 9.8 0.930 101 Tunisia 0.732 0.701 4.2 14 0.957 2.9 0.962 6.7 0.952 102 Marshall Islands 0.731 .. .. .. .. 3.6 0.953 .. .. 102 Paraguay 0.731 0.684 6.4 4 0.936 1.4 0.982 15.4 0.891 104 Fiji 0.729 .. .. .. .. 1.2 0.985 .. .. 105 Egypt 0.728 0.695 4.5 14 0.955 2.3 0.971 8.4 0.940 106 Uzbekistan 0.727 0.696 4.3 16 0.958 3.4 0.955 5.6 0.960 107 Viet Nam 0.726 0.681 6.2 5 0.938 3.6 0.953 10.8 0.924 108 Saint Lucia 0.725 .. .. .. .. 2.6 0.966 .. .. 109 Lebanon 0.723 0.680 5.9 5 0.940 4.2 0.945 9.2 0.935 110 South Africa 0.717 0.667 7.0 –1 0.930 7.2 0.906 6.7 0.953 111 Palestine, State of 0.716 0.695 2.9 19 0.970 0.7 0.991 7.1 0.949 112 Indonesia 0.713 0.685 3.9 14 0.960 2.2 0.971 7.0 0.950 113 Philippines 0.710 0.687 3.2 16 0.968 1.3 0.984 6.8 0.952 114 Botswana 0.708 0.677 4.4 8 0.956 2.4 0.969 8.0 0.943 115 Jamaica 0.706 0.676 4.2 8 0.957 2.3 0.969 7.7 0.945 116 Samoa 0.702 .. .. .. .. 1.2 0.985 .. .. 117 Kyrgyzstan 0.701 0.683 2.6 14 0.975 1.4 0.981 4.4 0.968 118 Belize 0.700 0.668 4.6 7 0.954 1.8 0.977 9.8 0.931 302 HUMAN DEVELOPMENT REPORT 2023/2024 Continued → HDI RANK Human  Development  Index (HDI) Planetary pressures–adjusted HDI (PHDI) SDG 9.4 SDG 8.4, 12.2 Adjustment factor  for planetary  pressures Carbon dioxide  emissions per  capita (production) Carbon dioxide  emissions  (production) index Material footprint  per capita Material  footprint index Difference from  HDI valuea (%) Difference from  HDI ranka Value Value Value (tonnes) Value (tonnes) Value 2022 2022 2022 2022 2022 2021 2021 2022 2022 Medium human development 119 Venezuela (Bolivarian Republic of) 0.699 0.664 5.0 5 0.950 2.5 0.967 9.4 0.934 120 Bolivia (Plurinational State of) 0.698 0.662 5.2 4 0.948 1.8 0.977 11.3 0.920 120 Morocco 0.698 0.672 3.7 10 0.963 2.0 0.974 6.8 0.952 122 Nauru 0.696 .. .. .. .. 4.3 0.944 .. .. 123 Gabon 0.693 0.667 3.8 10 0.963 2.5 0.967 5.9 0.958 124 Suriname 0.690 .. .. .. .. 6.0 0.922 .. .. 125 Bhutan 0.681 0.615 9.7 –3 0.903 1.4 0.982 24.7 0.824 126 Tajikistan 0.679 0.664 2.2 10 0.978 1.0 0.987 4.4 0.969 127 El Salvador 0.674 0.649 3.7 5 0.963 1.2 0.985 8.2 0.942 128 Iraq 0.673 0.643 4.5 5 0.956 3.9 0.949 5.2 0.963 129 Bangladesh 0.670 0.656 2.1 8 0.980 0.6 0.992 4.6 0.967 130 Nicaragua 0.669 0.642 4.0 6 0.959 0.8 0.990 10.0 0.929 131 Cabo Verde 0.661 .. .. .. .. 1.0 0.988 .. .. 132 Tuvalu 0.653 .. .. .. .. 1.0 0.987 .. .. 133 Equatorial Guinea 0.650 0.624 4.0 5 0.960 3.4 0.955 5.0 0.964 134 India 0.644 0.625 3.0 7 0.971 1.9 0.975 4.8 0.966 135 Micronesia (Federated States of) 0.634 .. .. .. .. 1.4 0.982 .. .. 136 Guatemala 0.629 0.604 4.0 3 0.960 1.1 0.985 9.1 0.935 137 Kiribati 0.628 .. .. .. .. 0.5 0.993 .. .. 138 Honduras 0.624 0.606 2.9 5 0.972 1.1 0.986 6.1 0.957 139 Lao People's Democratic Republic 0.620 0.580 6.5 –3 0.936 3.1 0.959 12.2 0.914 140 Vanuatu 0.614 .. .. .. .. 0.7 0.991 .. .. 141 Sao Tome and Principe 0.613 .. .. .. .. 0.7 0.991 .. .. 142 Eswatini (Kingdom of) 0.610 .. .. .. .. 0.9 0.988 .. .. 142 Namibia 0.610 0.584 4.3 1 0.958 1.5 0.981 9.2 0.935 144 Myanmar 0.608 0.596 2.0 6 0.980 0.7 0.991 4.5 0.968 145 Ghana 0.602 0.586 2.7 4 0.974 0.6 0.992 6.1 0.957 146 Kenya 0.601 0.590 1.8 6 0.982 0.5 0.994 4.4 0.969 146 Nepal 0.601 0.581 3.3 3 0.967 0.5 0.993 8.5 0.940 148 Cambodia 0.600 0.572 4.7 –2 0.953 1.2 0.984 10.9 0.923 149 Congo 0.593 0.580 2.2 4 0.979 1.2 0.984 3.7 0.974 150 Angola 0.591 0.581 1.7 7 0.984 0.5 0.993 3.7 0.974 151 Cameroon 0.587 0.577 1.7 3 0.983 0.4 0.995 4.0 0.972 152 Comoros 0.586 .. .. .. .. 0.5 0.993 .. .. 153 Zambia 0.569 0.561 1.4 1 0.987 0.4 0.994 3.0 0.979 154 Papua New Guinea 0.568 0.558 1.8 1 0.983 0.8 0.990 3.4 0.976 155 Timor-Leste 0.566 .. .. .. .. 0.5 0.993 .. .. 156 Solomon Islands 0.562 .. .. .. .. 0.4 0.994 .. .. 157 Syrian Arab Republic 0.557 .. .. .. .. 1.3 0.983 .. .. 158 Haiti 0.552 0.546 1.1 1 0.989 0.2 0.997 2.7 0.981 159 Uganda 0.550 0.543 1.3 1 0.987 0.1 0.998 3.3 0.977 159 Zimbabwe 0.550 0.541 1.6 0 0.983 0.5 0.993 3.7 0.973 Low human development 161 Nigeria 0.548 0.539 1.6 –1 0.983 0.6 0.992 3.7 0.974 161 Rwanda 0.548 0.541 1.3 2 0.987 0.1 0.998 3.4 0.976 163 Togo 0.547 0.541 1.1 4 0.989 0.3 0.996 2.5 0.982 164 Mauritania 0.540 0.520 3.7 –1 0.964 1.0 0.987 8.4 0.940 164 Pakistan 0.540 0.528 2.2 1 0.979 1.0 0.987 4.2 0.970 166 Côte d’Ivoire 0.534 .. .. .. .. 0.4 0.994 .. .. 167 Tanzania (United Republic of) 0.532 0.525 1.3 2 0.986 0.2 0.997 3.4 0.976 168 Lesotho 0.521 .. .. .. .. 1.1 0.986 .. .. 169 Senegal 0.517 0.503 2.7 0 0.973 0.7 0.991 6.3 0.955 170 Sudan 0.516 0.506 1.9 2 0.982 0.5 0.994 4.3 0.970 171 Djibouti 0.515 0.493 4.3 –1 0.956 0.4 0.995 11.5 0.918 172 Malawi 0.508 0.501 1.4 2 0.986 0.1 0.999 3.8 0.973 173 Benin 0.504 0.494 2.0 2 0.980 0.6 0.992 4.5 0.968 174 Gambia 0.495 0.489 1.2 1 0.988 0.3 0.996 2.9 0.979 175 Eritrea 0.493 0.487 1.2 1 0.988 0.2 0.997 3.1 0.978 176 Ethiopia 0.492 0.485 1.4 1 0.986 0.2 0.998 3.7 0.974 TABLE 7 303 TABLE 7 / PLANETARY PRESSURES–ADJUSTED HUMAN DEVELOPMENT INDEX HDI RANK Human  Development  Index (HDI) Planetary pressures–adjusted HDI (PHDI) SDG 9.4 SDG 8.4, 12.2 Adjustment factor  for planetary  pressures Carbon dioxide  emissions per  capita (production) Carbon dioxide  emissions  (production) index Material footprint  per capita Material  footprint index Difference from  HDI valuea (%) Difference from  HDI ranka Value Value Value (tonnes) Value (tonnes) Value 2022 2022 2022 2022 2022 2021 2021 2022 2022 177 Liberia 0.487 0.482 1.0 0 0.991 0.2 0.998 2.3 0.984 177 Madagascar 0.487 0.483 0.8 1 0.992 0.1 0.998 2.0 0.986 179 Guinea-Bissau 0.483 .. .. .. .. 0.2 0.998 .. .. 180 Congo (Democratic Republic of the) 0.481 0.477 0.8 1 0.992 0.0 0.999 2.1 0.985 181 Guinea 0.471 0.462 1.9 1 0.981 0.4 0.995 4.6 0.967 182 Afghanistan 0.462 0.459 0.6 1 0.994 0.3 0.996 1.2 0.992 183 Mozambique 0.461 0.456 1.1 1 0.988 0.2 0.997 2.9 0.980 184 Sierra Leone 0.458 0.452 1.3 1 0.988 0.1 0.998 3.2 0.977 185 Burkina Faso 0.438 0.433 1.1 0 0.990 0.3 0.997 2.5 0.983 186 Yemen 0.424 0.420 0.9 0 0.992 0.4 0.995 1.7 0.988 187 Burundi 0.420 0.417 0.7 0 0.994 0.1 0.999 1.6 0.989 188 Mali 0.410 0.404 1.5 0 0.986 0.3 0.996 3.3 0.977 189 Chad 0.394 0.382 3.0 –2 0.969 0.1 0.998 8.3 0.941 189 Niger 0.394 0.389 1.3 0 0.987 0.1 0.998 3.5 0.975 191 Central African Republic 0.387 0.383 1.0 1 0.989 0.0 0.999 3.1 0.978 192 South Sudan 0.381 0.376 1.3 0 0.986 0.2 0.998 3.6 0.975 193 Somalia 0.380 0.376 1.1 1 0.988 0.0 1.000 3.2 0.977 Other countries or territories .. Korea (Democratic People’s Rep.
+
+Chunk 10 (source=hdr2023-24reporten.pdf | dist=0.4765):
+55 Brunei Darussalam 0.983 1 0.814 0.829 76.8  72.5  14.2  13.3  9.2  9.2  44,703  72,823  56 Russian Federation 1.021 1 0.829 0.812 75.7  64.7  15.8 d 15.5 d 12.5  12.3  21,781  33,001  57 Bahamas 1.007 1 0.822 0.817 77.8  70.8  12.2 m 11.6 m 12.8 d 12.7 d 28,375  37,085  57 Panama 1.017 1 0.826 0.813 80.1  73.7  13.9 d 12.6 d 10.9 d 10.4 d 27,611  36,447  59 Oman 0.937 3 0.780 0.833 76.0  72.4  13.5  12.6  12.3  11.7  13,055  45,769  Continued → 288 HUMAN DEVELOPMENT REPORT 2023/2024 HDI RANK SDG 3 SDG 4.3 SDG 4.4 SDG 8.5 Gender Development Index Human Development Index Life expectancy at birth Expected years of schooling Mean years of schooling Estimated gross national  income per capitaa Value (years) (years) (years) (2017 PPP $) Value Groupb Female Male Female Male Female Male Female Male Female Male 2022 2022 2022 2022 2022 2022 2022c 2022c 2022c 2022c 2022 2022 60 Georgia 1.005 1 0.815 0.811 76.5  66.8  17.0  16.5  12.8  12.6  12,237  20,141  60 Trinidad and Tobago 0.992 1 0.809 0.815 78.2  71.3  14.4 r 13.8 r 11.9 d 11.6 d 17,088  28,007  62 Barbados 1.030 2 0.815 0.792 79.6  75.7  18.3 d,f 14.8 d 10.4 s 9.1 s 12,595  17,214  63 Malaysia 0.973 2 0.794 0.816 78.8  74.0  13.4  12.5  10.7 d 10.8 d 19,262  34,983  64 Costa Rica 0.995 1 0.803 0.807 80.0  74.8  16.7 d 15.6 d 8.9  8.7  16,531  23,965  65 Serbia 0.986 1 0.799 0.810 77.0  71.3  15.2  13.8  11.2 d 11.9 d 15,909  23,388  66 Thailand 1.011 1 0.807 0.798 83.9  75.5  15.9  15.3  8.7 d 9.0 d 15,289  18,580  67 Kazakhstan 0.998 1 0.799 0.801 73.0  65.8  15.0  14.6  12.5 d 12.4 d 18,595  26,890  67 Seychelles 1.064 3 0.829 0.779 76.0  68.2  15.4  12.6  12.0 m 10.4  24,756  31,651  69 Belarus 1.003 1 0.801 0.799 78.4  68.1  13.9  14.0  12.3 d 12.2 d 14,502  23,022 High human development 70 Bulgaria 0.995 1 0.797 0.800 75.1  68.3  14.1  13.6  11.5  11.3  20,700  31,466  71 Palau 1.007 1 0.802 0.797 69.3  62.2  18.3 f,o 16.9 o 13.3 o 12.8 m 15,159  23,218  72 Mauritius 0.976 1 0.784 0.803 77.1  71.0  15.2  14.1  9.9 s 10.1 s 15,594  31,124  73 Grenada 0.976 1 0.781 0.801 78.3  72.6  17.1 d 16.1 d 9.8 m 9.9 n 9,775  17,412  74 Albania 0.977 1 0.780 0.798 79.5  74.5  14.7  14.3  9.8 s 10.4 s 13,199  17,398  75 China 0.962 2 0.771 0.802 81.3  76.0  15.7 d 14.8 d 7.5 m 8.7 t 13,292  22,567  76 Armenia 1.026 2 0.795 0.775 78.4  67.9  14.8  14.0  11.3  11.3  13,443  17,770  77 Mexico 0.979 1 0.770 0.787 78.2  71.5  15.0  14.1  9.1  9.4  13,548  25,008  78 Iran (Islamic Republic of) 0.880 5 0.710 0.806 77.5  71.9  14.2  14.1  10.7 d 10.8 d 4,140  25,192  78 Sri Lanka 0.947 3 0.751 0.793 80.2  72.9  14.1 d 13.2 d 11.1  11.4  6,241  17,990  80 Bosnia and Herzegovina 0.952 2 0.759 0.797 77.5  73.1  13.8  12.8  9.8  11.4  12,420  20,853  81 Saint Vincent and the Grenadines .. .. .. .. 71.7  66.7  16.4 d 16.1 d 11.0 o 11.0 o ..
+
+Chunk 11 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.4792):
+World Development, 35(5), 835–856.
+
+Chunk 12 (source=hdr2023-24reporten.pdf | dist=0.4808):
+World Development Indicators da­ tabase.
+
+Chunk 13 (source=hdr2023-24reporten.pdf | dist=0.4808):
+World Development Indicators da­ tabase.
+
+Chunk 14 (source=hdr2023-24reporten.pdf | dist=0.4808):
+World Development Indicators da­ tabase.
+
+Chunk 15 (source=hdr2023-24reporten.pdf | dist=0.4809):
+39.5 56.6 Human development groups Very high human development 0.150 — 15 13.5 29.3  87.7  90.1  54.0 69.4 High human development 0.339 — 65 28.7 26.0  74.0  78.4  49.8 74.2 Medium human development 0.476 — 152 37.8 23.0  40.5  55.6  34.2 75.7 Low human development 0.579 — 497 88.3 24.0  21.3  31.9  50.8 77.5 Developing countries 0.485 — 235 45.9 24.3  56.8  65.4  44.9 75.3 Regions Arab States 0.523 — 128 44.2 18.3  51.0  57.4  19.9 70.2 East Asia and the Pacific 0.340 — 78 21.4 21.0  72.5  79.0  54.0 75.4 Europe and Central Asia 0.224 — 21 19.5 26.0  83.7  89.9  45.4 69.6 Latin America and the Caribbean 0.386 — 85 52.3 34.1  64.4  64.2  51.6 75.3 South Asia 0.478 — 132 27.9 17.9  40.9  55.7  28.1 76.3 Sub-Saharan Africa 0.565 — 516 99.3 26.4  30.9  42.0  63.9 76.4 Least developed countries 0.556 — 354 92.4 25.1  23.4  33.8  50.4 75.5 Small island developing states 0.457 — 203 50.6 27.0  58.8  62.3  51.4 69.8 Organisation for Economic Co‑operation  and Development 0.194 — 21 18.5 32.7  86.7  89.3  53.0 68.7 World 0.462 — 215 41.9 26.2  64.1  71.0  46.8 73.9 TABLE 5 296 HUMAN DEVELOPMENT REPORT 2023/2024 TABLE 5 Notes a  Updated by HDRO based on data from International  Labour Organization (2023). b  Data refer to 2022 or the most recent year available. c  Updated by HDRO based on data from UNESCO Insti­ tute for Statistics (2023). d  Updated by HDRO based on data from Barro and Lee  (2018) and UNESCO Institute for Statistics (2023). e  Refers to 2018 based on UNESCO Institute for Statistics  (2023). f  Refers to 2013 based on UNESCO Institute for Statistics  (2023). g  Updated by HDRO based on data from UNESCO  Institute for Statistics (2023) and estimates using cross-­ country regression. h  Updated by HDRO based on data from Barro and Lee  (2018) and estimates using cross-­country regression. i  Refers to 2011 based on UNESCO Institute for Statistics  (2023). j  HDRO estimate based on data from Robert Barro and  Jong-­Wha Lee, ICF Macro Demographic and Health  Surveys, the Organisation for Economic Co-­operation  and Development, United Nations Children’s Fund (UNI­ CEF) Multiple Indicator Cluster Surveys and the United  Nations Educational, Scientific and Cultural Organization  Institute for Statistics. k  Excludes the 36 special rotating delegates appointed on  an ad hoc basis. l  Refers to 2019 based on UNESCO Institute for Statistics  (2023). m  Refers to 2021. n  Updated by HDRO based on data from UNESCO Insti­ tute for Statistics (2023) and UNICEF Multiple Indicator  Cluster Surveys for various years. o  Refers to 2019. p  Refers to 2018. q  Refers to 2008 based on UNESCO Institute for Statistics  (2023). Definitions Gender Inequality Index: A composite measure reflecting  inequality in achievement between women and men in three  dimensions: reproductive health, empowerment and the la­ bour market.
+
+--- Answer ---
+Switzerland ranks highest in the development report, with an HDI rank of 1 and an HDI value of 0.967 in 2022. (hdr2023-24reporten.pdf, score: 0.442, 0.496)
+
+============================================================
+Test 5: deep
+Question: What inequality issues are discussed?
+
+Total chunks retrieved: 40
+
+--- Top Retrieved Chunks ---
+
+Chunk 1 (source=hdr2023-24reporten.pdf | dist=0.3790):
+Separate­ ly from preferences, what people believe about the  sources of inequality also matters.
+
+Chunk 2 (source=hdr2023-24reporten.pdf | dist=0.3799):
+“Attitudes to Inequality: Preferences and  Beliefs.” IFS Deaton Review of Inequalities. Almelhem, A., Iyigun, M., Kennedy, A., and Rubin, J.
+
+Chunk 3 (source=hdr2023-24reporten.pdf | dist=0.3847):
+World Inequality Report 2022.
+
+Chunk 4 (source=hdr2023-24reporten.pdf | dist=0.4387):
+“Inequality Hinders  Group Efforts to Avoid Environmental Disasters.” Q  Open 1(1). Bruhin, A., Fehr, E., and Schunk, D.
+
+Chunk 5 (source=hdr2023-24reporten.pdf | dist=0.4413):
+One, by mitigating the drivers of inequality associ­ ated with the underprovision of global public goods.
+
+Chunk 6 (source=hdr2023-24reporten.pdf | dist=0.4484):
+Only a third of countries are expected to  meet SDG 1 by 2030.104 The poorest also suffered the  severest setbacks in health and education, including  premature mortality and lasting losses in learning.105 Global income inequality106 has also worsened over  the past decade, returning to the same level as in the  1950s.107 Between-­country income inequality had  been falling, as low- and middle-income countries  caught up to high-income countries, but the ­Covid-­19  pandemic reversed that for many countries.108  Within-­country income inequality has been rising in  many countries, exacerbated by the pandemic, as the  poorest households generally lost jobs and income  at higher rates than richer households.109 Inequality  of income and wealth is not inevitable­—­it is a polit­ ical choice.110 Understanding the drivers of within-­ country inequality, against the backdrop of how we  manage interdependence, is at the heart of the policy  discourse on inequality today. A backlash against gender equality in different  parts of the world has stalled its progress in many  places.111 Women’s civil liberties and political and eco­ nomic freedoms are being reversed in many contexts;  Figure 1.10 Climate change could result in an explosion of inequalities in human development 120 100 80 60 40 20 0 –20 –40 –60 –80 Change in deaths per 100,000 people 2020–2039  (Next decades) 2040–2059  (Mid-century) 2080–2099 (End of century) Arab States South Asia Sub-Saharan Africa Latin America and the Caribbean East Asia and the Paciﬁc Europe and Central Asia Developed Note: Very high emissions scenario. Source: Human Development Report Office based on Carleton and others (2022) and Human Climate Horizons (https://horizons.hdr.undp.org/). 40 HUMAN DEVELOPMENT REPORT 2023/2024 Figure 1.11 Trends in reducing global hunger have reversed 900 800 700 600 500 400 300 200 100 0 18 16 14 12 10 8 6 4 2 0 Number of people undernourished (millions) Prevalence of undernourishment (percent) Number of people undernourished (millions, left axis) Prevalence of undernourishment (percent, right axis)  2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 793.4 12.1 735.1 9.2 7.9 8.9 612.8 7.9 7.7 588.9 563.9 Note: Data for 2022 are projections. Source: FAO and others 2023. Figure 1.12 The Covid-­19 pandemic may have permanently shifted the trajectory for poverty reduction 12 11 10 9 8 7 6 Realized Pre-COVID-19 pandemic projection Nowcast/forecast 2015 2019 2020 2021 2022 2030 10.8 9.3 8.8 8.4 6.8 6.5 8.5 8.1 7.8 7.5 Share of the world population living below $2.15 a day (percent) Source: UN 2023c. Chapter 1 — Human development suffers when interdependence is mismanaged 41 on current trends it will take 40 more years for men  and women to be represented equally as leaders in  national issues.112 The reversal of various social and  developmental indicators coincides with the erosion  of several democratic norms and practices,113 spurred  in part by dissatisfaction with mismanaged interde­ pendence (chapter 2).114 There is interdependence between countries but  also interlinkages across challenges.
+
+Chunk 7 (source=hdr2023-24reporten.pdf | dist=0.4622):
+Evidence from  Latin America.” The Journal of Economic Inequality  20(4): 893–913. Rhoads, S.
+
+Chunk 8 (source=hdr2023-24reporten.pdf | dist=0.4667):
+Indeed, across all  regions human security and agency gaps go hand-­in- hand (figure O.7). Now add inequality.
+
+Chunk 9 (source=hdr2023-24reporten.pdf | dist=0.4716):
+“Fairness and the Development of  Inequality Acceptance.” Science 328(5982): 1176–1178. Almås, I., Cappelen, A.
+
+Chunk 10 (source=hdr2023-24reporten.pdf | dist=0.4721):
+Ac­ cessed 7 November 2023. World Inequality Database.
+
+Chunk 11 (source=hdr2023-24reporten.pdf | dist=0.4747):
+World Inequality  Database.
+
+Chunk 12 (source=hdr2023-24reporten.pdf | dist=0.4759):
+Thus, income  inequalities, which often intersect and are associated  with other inequalities in human development, shape  agency. In turn, inequalities in both income and educa­ tion are associated with inequalities in having an  interest in politics, linking inequalities and process­ es that matter to shape collective action outcomes.
+
+Chunk 13 (source=hdr2023-24reporten.pdf | dist=0.4810):
+Poor  access to public services is a major concern, however—one that clearly  has equity implications. 36.
+
+Chunk 14 (source=hdr2023-24reporten.pdf | dist=0.4834):
+Inequality per  se is not mentioned as a priority of citizens in a large recent Afrobarom­ eter survey of 34 African countries (Coulibaly, Silwé and Logan 2018).
+
+Chunk 15 (source=hdr2023-24reporten.pdf | dist=0.4856):
+Beyond In­ come, Beyond Averages, Beyond Today: Inequalities  in Human Development in the 21st Century.
+
+--- Answer ---
+The documents discuss several inequality issues, including:
+
+*   **Global income inequality**, which has worsened over the past decade and returned to 1950s levels.
+*   **Between-country income inequality**, which had been falling but reversed for many countries due to the Covid-19 pandemic.
+*   **Within-country income inequality**, which has been rising in many countries, exacerbated by the pandemic, with poorer households losing jobs and income at higher rates.
+*   **Inequality of wealth** within countries.
+*   **Gender inequality**, characterized by a backlash stalling progress, reversal of women’s civil liberties and political and economic freedoms, and slow progress in equal representation as leaders. Specific aspects like gender inequality in income, expenditure, savings, and job loss during the Covid-19 pandemic are also noted.
+*   **Inequalities in human development**, including setbacks in health and education (premature mortality, lasting learning losses) and an anticipated explosion of inequalities in human development due to climate change.
+*   **Inequalities in capabilities**.
+*   **Economic inequality**, and beliefs about the fairness of processes that generate these inequalities.
+*   **Political inequality**, including the emergence of political inequality in societies of increasing size and inequalities in having an interest in politics.
+*   **Inequality in access to public services**.
+*   **Intercountry inequalities**.
+*   **Global hunger** trends reversing (implying food inequality).
+
+(Source: hdr2023-24reporten.pdf)
+
+============================================================
+Test 6: negative
+Question: What is the GDP of India mentioned in the report?
+
+Total chunks retrieved: 40
+
+--- Top Retrieved Chunks ---
+
+Chunk 1 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.4110):
+GDP, PPP (constant 2005 international $). World Bank.
+
+Chunk 2 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.4538):
+Agriculture, value added (percentage of GDP).
+
+Chunk 3 (source=hdr2023-24reporten.pdf | dist=0.4794):
+2. https://indiastack.org/ (accessed 17 February 2024).
+
+Chunk 4 (source=hdr2023-24reporten.pdf | dist=0.5058):
+About 2.39 percent of 2021 GDP, compared with 1.25 percent for ad­ vanced economies. 6.
+
+Chunk 5 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.5089):
+Nonetheless,  the GDP generated by the travel and tourism industry.
+
+Chunk 6 (source=hdr2023-24reporten.pdf | dist=0.5177):
+All the figures included in the Statistical Annex are  from official sources.
+
+Chunk 7 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.5281):
+Agricultural value added (meaning the percentage of GDP from agriculture, including  forestry, fishing, and hunting) and poverty headcount at $1/day were also observed to be significantly and negatively affected.
+
+Chunk 8 (source=hdr2023-24reporten.pdf | dist=0.5312):
+.. .. 134 India 0.437 108 103 16.3 14.6  41.0  58.7  28.3 76.1 135 Micronesia (Federated States of) .. .. 74 35.7 7.1  ..
+
+Chunk 9 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.5313):
+Estimates range from $130 million per year for the peri- od 2010–5071 (World Bank 2010b) to $190.7 million per year for  the period 2010–20 (Kam et al.
+
+Chunk 10 (source=hdr2023-24reporten.pdf | dist=0.5319):
+The Financial Times Special Report, 19 January. Woolcock, M., and Narayan, D.
+
+Chunk 11 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.5329):
+This represents a  decline of 5.14 percent in the national GDP.
+
+Chunk 12 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.5349):
+Retrieved Febru- ary 20, 2013, from http://data.worldbank.org/indicator/ SH.STA.ACSN.UR World Bank.
+
+Chunk 13 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.5372):
+Retrieved  January 25, 2013, from http://data.worldbank.org/indicator/ ER.H2O.FWAG.ZS World Bank.
+
+Chunk 14 (source=hdr2023-24reporten.pdf | dist=0.5379):
+World  Economic Outlook database.
+
+Chunk 15 (source=World_Bank_Turn_Down_the_Heat.pdf | dist=0.5404):
+The presented estimates are based on 2009 prices and  thus do not consider inflation (World Bank 2011a). Box 5.3: The 2005 Mumbai Flooding Severe flooding in 2005 caused 500 deaths and an estimated  $1.7 billion in economic damage in Mumbai, the commercial  and financial hub of India and the city that generates about five  percent of the nation’s GDP (Ranger et al.
+
+--- Answer ---
+The provided documents state that Mumbai generates about five percent of India's national GDP. However, the total GDP of India is not explicitly mentioned in the documents.
+
+(Source: World_Bank_Turn_Down_the_Heat.pdf)

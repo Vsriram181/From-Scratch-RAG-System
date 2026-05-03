@@ -1,0 +1,18 @@
+# Secret API Keys
+.env
+
+# Database (Updated to match your actual folder name)
+vector_db/
+*.db
+
+# Python junk
+__pycache__/
+*.py[cod]
+
+# Mac junk
+.DS_Store
+
+# Chroma / embedding artifacts
+*.sqlite3
+*.parquet
+
