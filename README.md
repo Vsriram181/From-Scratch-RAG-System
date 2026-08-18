@@ -95,7 +95,7 @@ The system is tested using multiple query types:
 Evaluation output is saved to:
 
 ```
-evaluation.txt
+evaluation_results.txt
 ```
 
 ---
